@@ -1,0 +1,92 @@
+{
+  "slug": "pulseras",
+  "name": "Hilo y Bola",
+  "mark": "◉",
+  "category": "Bisutería · cuentas redondas",
+  "title": "Cuántas cuentas necesito para una pulsera y cuántos paquetes comprar",
+  "headline": "Cuentas para tus pulseras",
+  "desc": "Ajusta la talla, el diámetro y la holgura. Calcula las piezas de cada pulsera y descuenta las que ya tienes en casa.",
+  "hint": "Para una vuelta de hilo elástico con bolas iguales. Mide la muñeca sin holgura y añade el margen por separado.",
+  "label": "Tu lista de materiales",
+  "method": "Convertimos muñeca y holgura a milímetros. La línea que pasa por los centros de las bolas tiene un radio mayor en medio diámetro. Aproximamos su longitud sumando π × diámetro al contorno interior. Dividimos por el diámetro y redondeamos hacia arriba. La forma de la muñeca y los huecos entre piezas cambian el ajuste real.",
+  "example": "Con 16 cm de muñeca, 1 cm de holgura y cuentas de 8 mm, el cálculo da 24,39 piezas. Usa 25. Para tres pulseras hacen falta 75 cuentas. Si guardas 30, basta un paquete de 50 y sobran cinco.",
+  "faq": [
+    [
+      "¿Por qué salen más bolas de las que caben en una línea recta?",
+      "El hilo describe una circunferencia mayor que el hueco que ocupa la muñeca. Con cuentas gruesas, la diferencia en centímetros se aprecia especialmente."
+    ],
+    [
+      "¿Puedo mezclar diámetros?",
+      "La fórmula supone una sola medida. Para mezclar, forma una repetición del patrón, mide el tramo y verifica el interior de la pulsera montada."
+    ],
+    [
+      "¿Cuánto elástico debo cortar?",
+      "Deja ambos extremos lo bastante largos para sujetarlos y anudar con comodidad. Prueba primero el paso por el agujero y sigue el método de cierre del fabricante del elástico."
+    ]
+  ],
+  "guides": [
+    {
+      "key": "medir-muneca",
+      "title": "Cómo medir la muñeca y elegir la holgura",
+      "desc": "Distingue la medida de la piel del espacio libre que quieres dejar.",
+      "first": "Encuentra la posición habitual",
+      "one": "Rodea con una cinta flexible el punto donde quedará la pulsera. Apoya la cinta sin hacer presión y sin meter un dedo debajo. Con una tira de papel, marca el cruce, estira el papel y mide desde el extremo hasta la marca.",
+      "second": "Prueba dos tallas vecinas",
+      "two": "Haz dos aros de papel, uno con medio centímetro adicional y otro con un centímetro. Comprueba cuál se desplaza como quieres. Introduce solo esa diferencia en la casilla de holgura. El papel ayuda a comparar, pero las bolas cambian la sensación.",
+      "example": "Para 16 cm y cuentas de 8 mm, pasar de 0,5 a 1 cm de holgura cambia la propuesta de 24 a 25 piezas. Ensarta la última sin cerrar y decide con la pulsera puesta.",
+      "table": ""
+    },
+    {
+      "key": "tabla-cuentas",
+      "title": "Tabla de cuentas por diámetro",
+      "desc": "Compara bolas de 4 a 12 mm y prepara varias pulseras de la misma talla.",
+      "first": "Cuenta unidades aprovechables",
+      "one": "Separa las cuentas con agujero obstruido y las que no encajan en el color del diseño. Si compras una tira, cuenta lo que trae o consulta el número de piezas. Una longitud comercial puede incluir huecos y nudos.",
+      "second": "Redondea en el orden correcto",
+      "two": "Primero calcula piezas enteras para una pulsera. Multiplica después por la cantidad de pulseras, resta existencias y redondea la compra a paquetes enteros. Redondear paquetes por pulsera puede inflar el pedido.",
+      "example": "Cinco pulseras de 8 mm necesitan 125 piezas. Con paquetes de 50, tres paquetes cubren el lote. Si ya tienes 25 piezas aprovechables, bastan dos paquetes exactos.",
+      "table": "<table><caption>Muñeca de 16 cm y 1 cm de holgura</caption><thead><tr><th scope=\"col\">Cuenta</th><th scope=\"col\">Una pulsera</th><th scope=\"col\">Cinco pulseras</th></tr></thead><tbody><tr><td>4 mm</td><td>46</td><td>230</td></tr><tr><td>6 mm</td><td>32</td><td>160</td></tr><tr><td>8 mm</td><td>25</td><td>125</td></tr><tr><td>10 mm</td><td>21</td><td>105</td></tr><tr><td>12 mm</td><td>18</td><td>90</td></tr></tbody></table>"
+    }
+  ],
+  "fields": [
+    [
+      "Muñeca (cm)",
+      16,
+      5,
+      40
+    ],
+    [
+      "Diámetro de cuenta (mm)",
+      8,
+      1,
+      30
+    ],
+    [
+      "Holgura interior (cm)",
+      1,
+      0,
+      10
+    ],
+    [
+      "Pulseras iguales",
+      3,
+      1,
+      1000,
+      1
+    ],
+    [
+      "Piezas por paquete",
+      50,
+      1,
+      10000,
+      1
+    ],
+    [
+      "Piezas que ya tienes",
+      0,
+      0,
+      100000,
+      1
+    ]
+  ]
+}
